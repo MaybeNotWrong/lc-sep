@@ -28,12 +28,27 @@
    },
    {
     "author": "artbn",
-    "counts": 2,
+    "counts": 3,
     "has_wrc_req": false
    },
    {
     "author": "davidjl123",
     "counts": 2,
+    "has_wrc_req": false
+   },
+   {
+    "author": "treje",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
+    "author": "amazingpikachu_38",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
+    "author": "typin_g",
+    "counts": 1,
     "has_wrc_req": false
    },
    {
@@ -45,24 +60,9 @@
     "author": "Multiconcepted",
     "counts": 1,
     "has_wrc_req": false
-   },
-   {
-    "author": "amazingpikachu_38",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
-    "author": "treje",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
-    "author": "typin_g",
-    "counts": 1,
-    "has_wrc_req": false
    }
   ],
-  "total_counts": 4000
+  "total_counts": 4001
  },
  "100k": {
   "hoc": [
@@ -143,11 +143,11 @@
     "counts": 18
    },
    {
-    "author": "TheMatsValk",
-    "counts": 13
+    "author": "artbn",
+    "counts": 14
    },
    {
-    "author": "artbn",
+    "author": "TheMatsValk",
     "counts": 13
    },
    {
@@ -191,7 +191,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 22170
+  "total_counts": 22171
  },
- "latest_count": 42622166
+ "latest_count": 42622167
 }
