@@ -3,12 +3,12 @@
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 140,
+    "counts": 374,
     "has_wrc_req": false
    },
    {
     "author": "noduorg",
-    "counts": 129,
+    "counts": 363,
     "has_wrc_req": false
    },
    {
@@ -37,6 +37,11 @@
     "has_wrc_req": false
    },
    {
+    "author": "treje",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
     "author": "typin_g",
     "counts": 1,
     "has_wrc_req": false
@@ -50,24 +55,23 @@
     "author": "TheMatsValk",
     "counts": 1,
     "has_wrc_req": false
-   },
-   {
-    "author": "treje",
-    "counts": 1,
-    "has_wrc_req": false
    }
   ],
-  "total_counts": 302
+  "total_counts": 770
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 5796
+    "counts": 6030
    },
    {
     "author": "Lonadont",
     "counts": 3425
+   },
+   {
+    "author": "noduorg",
+    "counts": 2063
    },
    {
     "author": "TehVulpez",
@@ -76,10 +80,6 @@
    {
     "author": "Oscar1237645",
     "counts": 1840
-   },
-   {
-    "author": "noduorg",
-    "counts": 1829
    },
    {
     "author": "treje",
@@ -186,7 +186,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 18472
+  "total_counts": 18940
  },
- "latest_count": 42618468
+ "latest_count": 42618936
 }
