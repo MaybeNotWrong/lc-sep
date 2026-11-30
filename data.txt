@@ -3,7 +3,7 @@
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 28,
+    "counts": 29,
     "has_wrc_req": false
    },
    {
@@ -37,6 +37,11 @@
     "has_wrc_req": false
    },
    {
+    "author": "vovker1",
+    "counts": 2,
+    "has_wrc_req": false
+   },
+   {
     "author": "cuteballgames",
     "counts": 2,
     "has_wrc_req": false
@@ -50,20 +55,15 @@
     "author": "Trial-Name",
     "counts": 1,
     "has_wrc_req": false
-   },
-   {
-    "author": "vovker1",
-    "counts": 1,
-    "has_wrc_req": false
    }
   ],
-  "total_counts": 99
+  "total_counts": 101
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 8822
+    "counts": 8823
    },
    {
     "author": "noduorg",
@@ -162,11 +162,11 @@
     "counts": 3
    },
    {
-    "author": "buy_me_a_pint",
-    "counts": 2
+    "author": "vovker1",
+    "counts": 3
    },
    {
-    "author": "vovker1",
+    "author": "buy_me_a_pint",
     "counts": 2
    },
    {
@@ -186,7 +186,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 25203
+  "total_counts": 25205
  },
- "latest_count": 42625199
+ "latest_count": 42625201
 }
