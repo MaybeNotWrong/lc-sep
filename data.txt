@@ -8,7 +8,7 @@
    },
    {
     "author": "noduorg",
-    "counts": 23,
+    "counts": 24,
     "has_wrc_req": false
    },
    {
@@ -42,6 +42,11 @@
     "has_wrc_req": false
    },
    {
+    "author": "vovker1",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
     "author": "Trial-Name",
     "counts": 1,
     "has_wrc_req": false
@@ -52,7 +57,7 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 91
+  "total_counts": 93
  },
  "100k": {
   "hoc": [
@@ -62,7 +67,7 @@
    },
    {
     "author": "noduorg",
-    "counts": 4636
+    "counts": 4637
    },
    {
     "author": "Lonadont",
@@ -161,6 +166,10 @@
     "counts": 2
    },
    {
+    "author": "vovker1",
+    "counts": 2
+   },
+   {
     "author": "Altruistic_Action_18",
     "counts": 1
    },
@@ -175,13 +184,9 @@
    {
     "author": "HyperLexus",
     "counts": 1
-   },
-   {
-    "author": "vovker1",
-    "counts": 1
    }
   ],
-  "total_counts": 25195
+  "total_counts": 25197
  },
- "latest_count": 42625191
+ "latest_count": 42625193
 }
