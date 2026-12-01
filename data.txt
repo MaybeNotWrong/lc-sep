@@ -3,8 +3,8 @@
   "hoc": [
    {
     "author": "noduorg",
-    "counts": 5073,
-    "has_wrc_req": false
+    "counts": 5208,
+    "has_wrc_req": true
    },
    {
     "author": "TehVulpez",
@@ -13,7 +13,7 @@
    },
    {
     "author": "Both_Owl_1909",
-    "counts": 824,
+    "counts": 959,
     "has_wrc_req": false
    },
    {
@@ -42,6 +42,11 @@
     "has_wrc_req": false
    },
    {
+    "author": "treje",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
     "author": "Multiconcepted",
     "counts": 1,
     "has_wrc_req": false
@@ -52,32 +57,27 @@
     "has_wrc_req": false
    },
    {
-    "author": "amazingpikachu_38",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
-    "author": "treje",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
     "author": "artbn",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
+    "author": "amazingpikachu_38",
     "counts": 1,
     "has_wrc_req": false
    }
   ],
-  "total_counts": 10594
+  "total_counts": 10864
  },
  "100k": {
   "hoc": [
    {
     "author": "noduorg",
-    "counts": 10038
+    "counts": 10173
    },
    {
     "author": "Both_Owl_1909",
-    "counts": 9737
+    "counts": 9872
    },
    {
     "author": "TehVulpez",
@@ -196,7 +196,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 36737
+  "total_counts": 37007
  },
- "latest_count": 42636733
+ "latest_count": 42637003
 }
