@@ -3,7 +3,12 @@
   "hoc": [
    {
     "author": "ddodd69",
-    "counts": 3,
+    "counts": 4,
+    "has_wrc_req": false
+   },
+   {
+    "author": "MrGally75",
+    "counts": 2,
     "has_wrc_req": false
    },
    {
@@ -12,22 +17,17 @@
     "has_wrc_req": false
    },
    {
-    "author": "Both_Owl_1909",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
-    "author": "MrGally75",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
     "author": "Multiconcepted",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
+    "author": "Both_Owl_1909",
     "counts": 1,
     "has_wrc_req": false
    }
   ],
-  "total_counts": 7
+  "total_counts": 9
  },
  "100k": {
   "hoc": [
@@ -57,11 +57,11 @@
    },
    {
     "author": "ddodd69",
-    "counts": 909
+    "counts": 910
    },
    {
     "author": "MrGally75",
-    "counts": 762
+    "counts": 763
    },
    {
     "author": "Chalupa_Grandpa",
@@ -160,7 +160,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 37205
+  "total_counts": 37207
  },
- "latest_count": 42637201
+ "latest_count": 42637203
 }
