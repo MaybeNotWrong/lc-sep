@@ -3,17 +3,17 @@
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 653,
+    "counts": 820,
+    "has_wrc_req": false
+   },
+   {
+    "author": "typin_g",
+    "counts": 381,
     "has_wrc_req": false
    },
    {
     "author": "treje",
     "counts": 349,
-    "has_wrc_req": false
-   },
-   {
-    "author": "typin_g",
-    "counts": 214,
     "has_wrc_req": false
    },
    {
@@ -67,13 +67,13 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 1408
+  "total_counts": 1742
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 10980
+    "counts": 11147
    },
    {
     "author": "noduorg",
@@ -104,12 +104,12 @@
     "counts": 792
    },
    {
-    "author": "Chalupa_Grandpa",
-    "counts": 255
+    "author": "typin_g",
+    "counts": 407
    },
    {
-    "author": "typin_g",
-    "counts": 240
+    "author": "Chalupa_Grandpa",
+    "counts": 255
    },
    {
     "author": "Multiconcepted",
@@ -200,7 +200,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 39551
+  "total_counts": 39885
  },
- "latest_count": 42639547
+ "latest_count": 42639881
 }
