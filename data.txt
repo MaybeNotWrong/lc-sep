@@ -3,12 +3,7 @@
   "hoc": [
    {
     "author": "noduorg",
-    "counts": 10,
-    "has_wrc_req": false
-   },
-   {
-    "author": "naimagawa",
-    "counts": 9,
+    "counts": 11,
     "has_wrc_req": false
    },
    {
@@ -17,12 +12,17 @@
     "has_wrc_req": false
    },
    {
-    "author": "treje",
-    "counts": 4,
+    "author": "naimagawa",
+    "counts": 9,
     "has_wrc_req": false
    },
    {
     "author": "TehVulpez",
+    "counts": 4,
+    "has_wrc_req": false
+   },
+   {
+    "author": "treje",
     "counts": 4,
     "has_wrc_req": false
    },
@@ -52,7 +52,7 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 44
+  "total_counts": 45
  },
  "100k": {
   "hoc": [
@@ -62,7 +62,7 @@
    },
    {
     "author": "noduorg",
-    "counts": 10205
+    "counts": 10206
    },
    {
     "author": "TehVulpez",
@@ -185,7 +185,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 46427
+  "total_counts": 46428
  },
- "latest_count": 42646423
+ "latest_count": 42646424
 }
