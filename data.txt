@@ -2,17 +2,22 @@
  "day": {
   "hoc": [
    {
+    "author": "davidjl123",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
     "author": "artbn",
     "counts": 1,
     "has_wrc_req": false
    },
    {
-    "author": "davidjl123",
+    "author": "amazingpikachu_38",
     "counts": 1,
     "has_wrc_req": false
    }
   ],
-  "total_counts": 2
+  "total_counts": 3
  },
  "100k": {
   "hoc": [
@@ -86,7 +91,7 @@
    },
    {
     "author": "amazingpikachu_38",
-    "counts": 28
+    "counts": 29
    },
    {
     "author": "artbn",
@@ -145,7 +150,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 46385
+  "total_counts": 46386
  },
- "latest_count": 42646381
+ "latest_count": 42646382
 }
