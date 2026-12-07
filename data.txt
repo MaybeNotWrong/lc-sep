@@ -22,13 +22,18 @@
     "has_wrc_req": false
    },
    {
+    "author": "noduorg",
+    "counts": 3,
+    "has_wrc_req": false
+   },
+   {
     "author": "naimagawa",
     "counts": 3,
     "has_wrc_req": false
    },
    {
-    "author": "noduorg",
-    "counts": 1,
+    "author": "Lonadont",
+    "counts": 3,
     "has_wrc_req": false
    },
    {
@@ -43,11 +48,6 @@
    },
    {
     "author": "Trial-Name",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
-    "author": "Lonadont",
     "counts": 1,
     "has_wrc_req": false
    },
@@ -72,7 +72,7 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 55
+  "total_counts": 59
  },
  "100k": {
   "hoc": [
@@ -82,7 +82,7 @@
    },
    {
     "author": "noduorg",
-    "counts": 16170
+    "counts": 16172
    },
    {
     "author": "TehVulpez",
@@ -90,7 +90,7 @@
    },
    {
     "author": "Lonadont",
-    "counts": 6231
+    "counts": 6233
    },
    {
     "author": "naimagawa",
@@ -173,11 +173,7 @@
     "counts": 5
    },
    {
-    "author": "vovker1",
-    "counts": 4
-   },
-   {
-    "author": "LeinadSpoon",
+    "author": "BobRoss938",
     "counts": 4
    },
    {
@@ -185,7 +181,11 @@
     "counts": 4
    },
    {
-    "author": "BobRoss938",
+    "author": "LeinadSpoon",
+    "counts": 4
+   },
+   {
+    "author": "vovker1",
     "counts": 4
    },
    {
@@ -193,11 +193,11 @@
     "counts": 2
    },
    {
-    "author": "AzureCeleste",
+    "author": "Altruistic_Action_18",
     "counts": 1
    },
    {
-    "author": "Altruistic_Action_18",
+    "author": "AzureCeleste",
     "counts": 1
    },
    {
@@ -205,7 +205,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 60288
+  "total_counts": 60292
  },
- "latest_count": 42660284
+ "latest_count": 42660288
 }
