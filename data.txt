@@ -2,12 +2,12 @@
  "day": {
   "hoc": [
    {
-    "author": "noduorg",
-    "counts": 2667,
+    "author": "Both_Owl_1909",
+    "counts": 2746,
     "has_wrc_req": true
    },
    {
-    "author": "Both_Owl_1909",
+    "author": "noduorg",
     "counts": 2667,
     "has_wrc_req": true
    },
@@ -18,7 +18,7 @@
    },
    {
     "author": "Lonadont",
-    "counts": 161,
+    "counts": 238,
     "has_wrc_req": false
    },
    {
@@ -57,6 +57,11 @@
     "has_wrc_req": false
    },
    {
+    "author": "luca8493",
+    "counts": 2,
+    "has_wrc_req": false
+   },
+   {
     "author": "artbn",
     "counts": 2,
     "has_wrc_req": false
@@ -87,13 +92,13 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 6395
+  "total_counts": 6553
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 19585
+    "counts": 19664
    },
    {
     "author": "noduorg",
@@ -101,7 +106,7 @@
    },
    {
     "author": "Lonadont",
-    "counts": 6391
+    "counts": 6468
    },
    {
     "author": "TehVulpez",
@@ -172,15 +177,19 @@
     "counts": 27
    },
    {
-    "author": "Antichess",
-    "counts": 22
-   },
-   {
     "author": "Tranquilsunrise",
     "counts": 22
    },
    {
+    "author": "Antichess",
+    "counts": 22
+   },
+   {
     "author": "luca8493",
+    "counts": 8
+   },
+   {
+    "author": "LeinadSpoon",
     "counts": 6
    },
    {
@@ -188,19 +197,15 @@
     "counts": 6
    },
    {
-    "author": "LeinadSpoon",
-    "counts": 6
-   },
-   {
     "author": "Cox_1920",
     "counts": 5
    },
    {
-    "author": "BobRoss938",
+    "author": "vovker1",
     "counts": 4
    },
    {
-    "author": "vovker1",
+    "author": "BobRoss938",
     "counts": 4
    },
    {
@@ -208,11 +213,11 @@
     "counts": 2
    },
    {
-    "author": "Altruistic_Action_18",
+    "author": "AzureCeleste",
     "counts": 1
    },
    {
-    "author": "AzureCeleste",
+    "author": "Altruistic_Action_18",
     "counts": 1
    },
    {
@@ -220,7 +225,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 66628
+  "total_counts": 66786
  },
- "latest_count": 42666624
+ "latest_count": 42666782
 }
