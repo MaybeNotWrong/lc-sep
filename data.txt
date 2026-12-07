@@ -2,13 +2,18 @@
  "day": {
   "hoc": [
    {
+    "author": "treje",
+    "counts": 532,
+    "has_wrc_req": false
+   },
+   {
     "author": "Both_Owl_1909",
     "counts": 361,
     "has_wrc_req": false
    },
    {
-    "author": "treje",
-    "counts": 320,
+    "author": "noduorg",
+    "counts": 240,
     "has_wrc_req": false
    },
    {
@@ -19,11 +24,6 @@
    {
     "author": "Lonadont",
     "counts": 31,
-    "has_wrc_req": false
-   },
-   {
-    "author": "noduorg",
-    "counts": 28,
     "has_wrc_req": false
    },
    {
@@ -87,7 +87,7 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 855
+  "total_counts": 1279
  },
  "100k": {
   "hoc": [
@@ -97,7 +97,7 @@
    },
    {
     "author": "noduorg",
-    "counts": 16197
+    "counts": 16409
    },
    {
     "author": "TehVulpez",
@@ -113,7 +113,7 @@
    },
    {
     "author": "treje",
-    "counts": 3020
+    "counts": 3232
    },
    {
     "author": "greenpeppercat",
@@ -172,11 +172,11 @@
     "counts": 27
    },
    {
-    "author": "Tranquilsunrise",
+    "author": "Antichess",
     "counts": 22
    },
    {
-    "author": "Antichess",
+    "author": "Tranquilsunrise",
     "counts": 22
    },
    {
@@ -184,11 +184,11 @@
     "counts": 6
    },
    {
-    "author": "LeinadSpoon",
+    "author": "Trial-Name",
     "counts": 6
    },
    {
-    "author": "Trial-Name",
+    "author": "LeinadSpoon",
     "counts": 6
    },
    {
@@ -196,11 +196,11 @@
     "counts": 5
    },
    {
-    "author": "vovker1",
+    "author": "BobRoss938",
     "counts": 4
    },
    {
-    "author": "BobRoss938",
+    "author": "vovker1",
     "counts": 4
    },
    {
@@ -208,11 +208,11 @@
     "counts": 2
    },
    {
-    "author": "AzureCeleste",
+    "author": "Altruistic_Action_18",
     "counts": 1
    },
    {
-    "author": "Altruistic_Action_18",
+    "author": "AzureCeleste",
     "counts": 1
    },
    {
@@ -220,7 +220,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 61088
+  "total_counts": 61512
  },
- "latest_count": 42661084
+ "latest_count": 42661508
 }
