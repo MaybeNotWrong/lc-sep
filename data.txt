@@ -22,7 +22,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "naimagawa",
+    "author": "Trial-Name",
+    "counts": 3,
+    "has_wrc_req": false
+   },
+   {
+    "author": "TehVulpez",
     "counts": 2,
     "has_wrc_req": false
    },
@@ -32,12 +37,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "TehVulpez",
+    "author": "naimagawa",
     "counts": 2,
     "has_wrc_req": false
    },
    {
-    "author": "Trial-Name",
+    "author": "noduorg",
     "counts": 2,
     "has_wrc_req": false
    },
@@ -50,14 +55,9 @@
     "author": "Multiconcepted",
     "counts": 1,
     "has_wrc_req": false
-   },
-   {
-    "author": "noduorg",
-    "counts": 1,
-    "has_wrc_req": false
    }
   ],
-  "total_counts": 49
+  "total_counts": 51
  },
  "100k": {
   "hoc": [
@@ -67,7 +67,7 @@
    },
    {
     "author": "noduorg",
-    "counts": 18843
+    "counts": 18844
    },
    {
     "author": "Lonadont",
@@ -142,19 +142,19 @@
     "counts": 30
    },
    {
-    "author": "Tranquilsunrise",
-    "counts": 22
-   },
-   {
     "author": "Antichess",
     "counts": 22
    },
    {
-    "author": "luca8493",
-    "counts": 8
+    "author": "Tranquilsunrise",
+    "counts": 22
    },
    {
     "author": "Trial-Name",
+    "counts": 9
+   },
+   {
+    "author": "luca8493",
     "counts": 8
    },
    {
@@ -166,11 +166,11 @@
     "counts": 5
    },
    {
-    "author": "vovker1",
+    "author": "BobRoss938",
     "counts": 4
    },
    {
-    "author": "BobRoss938",
+    "author": "vovker1",
     "counts": 4
    },
    {
@@ -178,7 +178,7 @@
     "counts": 2
    },
    {
-    "author": "h0rseycat",
+    "author": "Altruistic_Action_18",
     "counts": 1
    },
    {
@@ -186,7 +186,7 @@
     "counts": 1
    },
    {
-    "author": "Altruistic_Action_18",
+    "author": "h0rseycat",
     "counts": 1
    },
    {
@@ -194,7 +194,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 67215
+  "total_counts": 67217
  },
- "latest_count": 42667211
+ "latest_count": 42667213
 }
