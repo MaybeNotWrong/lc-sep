@@ -2,13 +2,18 @@
  "day": {
   "hoc": [
    {
+    "author": "Both_Owl_1909",
+    "counts": 17,
+    "has_wrc_req": false
+   },
+   {
     "author": "ddodd69",
     "counts": 15,
     "has_wrc_req": false
    },
    {
-    "author": "Both_Owl_1909",
-    "counts": 13,
+    "author": "treje",
+    "counts": 12,
     "has_wrc_req": false
    },
    {
@@ -18,11 +23,6 @@
    },
    {
     "author": "naimagawa",
-    "counts": 7,
-    "has_wrc_req": false
-   },
-   {
-    "author": "treje",
     "counts": 7,
     "has_wrc_req": false
    },
@@ -77,13 +77,13 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 73
+  "total_counts": 82
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 20825
+    "counts": 20829
    },
    {
     "author": "noduorg",
@@ -103,7 +103,7 @@
    },
    {
     "author": "treje",
-    "counts": 3565
+    "counts": 3570
    },
    {
     "author": "greenpeppercat",
@@ -166,11 +166,11 @@
     "counts": 31
    },
    {
-    "author": "Tranquilsunrise",
+    "author": "Antichess",
     "counts": 22
    },
    {
-    "author": "Antichess",
+    "author": "Tranquilsunrise",
     "counts": 22
    },
    {
@@ -186,11 +186,11 @@
     "counts": 5
    },
    {
-    "author": "Cox_1920",
+    "author": "BobRoss938",
     "counts": 5
    },
    {
-    "author": "BobRoss938",
+    "author": "Cox_1920",
     "counts": 5
    },
    {
@@ -198,19 +198,19 @@
     "counts": 4
    },
    {
-    "author": "h0rseycat",
-    "counts": 2
-   },
-   {
     "author": "buy_me_a_pint",
     "counts": 2
    },
    {
-    "author": "AzureCeleste",
-    "counts": 1
+    "author": "h0rseycat",
+    "counts": 2
    },
    {
     "author": "Altruistic_Action_18",
+    "counts": 1
+   },
+   {
+    "author": "AzureCeleste",
     "counts": 1
    },
    {
@@ -218,7 +218,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 69419
+  "total_counts": 69428
  },
- "latest_count": 42669414
+ "latest_count": 42669423
 }
