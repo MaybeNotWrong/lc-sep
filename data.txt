@@ -3,27 +3,27 @@
   "hoc": [
    {
     "author": "noduorg",
-    "counts": 3387,
+    "counts": 3453,
     "has_wrc_req": true
    },
    {
     "author": "TehVulpez",
-    "counts": 3362,
+    "counts": 3380,
     "has_wrc_req": true
    },
    {
+    "author": "treje",
+    "counts": 105,
+    "has_wrc_req": false
+   },
+   {
     "author": "Both_Owl_1909",
-    "counts": 94,
+    "counts": 95,
     "has_wrc_req": false
    },
    {
     "author": "naimagawa",
     "counts": 56,
-    "has_wrc_req": false
-   },
-   {
-    "author": "treje",
-    "counts": 55,
     "has_wrc_req": false
    },
    {
@@ -47,18 +47,13 @@
     "has_wrc_req": false
    },
    {
-    "author": "davidjl123",
-    "counts": 3,
-    "has_wrc_req": false
-   },
-   {
     "author": "Multiconcepted",
     "counts": 3,
     "has_wrc_req": false
    },
    {
-    "author": "Tranquilsunrise",
-    "counts": 2,
+    "author": "davidjl123",
+    "counts": 3,
     "has_wrc_req": false
    },
    {
@@ -73,6 +68,11 @@
    },
    {
     "author": "typin_g",
+    "counts": 2,
+    "has_wrc_req": false
+   },
+   {
+    "author": "Tranquilsunrise",
     "counts": 2,
     "has_wrc_req": false
    },
@@ -92,21 +92,21 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 7053
+  "total_counts": 7188
  },
  "100k": {
   "hoc": [
    {
     "author": "noduorg",
-    "counts": 22235
+    "counts": 22301
    },
    {
     "author": "Both_Owl_1909",
-    "counts": 22208
+    "counts": 22209
    },
    {
     "author": "TehVulpez",
-    "counts": 10774
+    "counts": 10792
    },
    {
     "author": "Lonadont",
@@ -114,7 +114,7 @@
    },
    {
     "author": "treje",
-    "counts": 5058
+    "counts": 5108
    },
    {
     "author": "naimagawa",
@@ -205,27 +205,27 @@
     "counts": 5
    },
    {
-    "author": "Cox_1920",
-    "counts": 5
-   },
-   {
     "author": "BobRoss938",
     "counts": 5
    },
    {
-    "author": "h0rseycat",
-    "counts": 2
+    "author": "Cox_1920",
+    "counts": 5
    },
    {
     "author": "buy_me_a_pint",
     "counts": 2
    },
    {
-    "author": "AzureCeleste",
-    "counts": 1
+    "author": "h0rseycat",
+    "counts": 2
    },
    {
     "author": "Altruistic_Action_18",
+    "counts": 1
+   },
+   {
+    "author": "AzureCeleste",
     "counts": 1
    },
    {
@@ -233,7 +233,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 79973
+  "total_counts": 80108
  },
- "latest_count": 42679968
+ "latest_count": 42680103
 }
