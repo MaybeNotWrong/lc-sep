@@ -3,12 +3,12 @@
   "hoc": [
    {
     "author": "noduorg",
-    "counts": 4587,
+    "counts": 4788,
     "has_wrc_req": true
    },
    {
     "author": "TehVulpez",
-    "counts": 4060,
+    "counts": 4260,
     "has_wrc_req": true
    },
    {
@@ -52,12 +52,17 @@
     "has_wrc_req": false
    },
    {
+    "author": "TheMatsValk",
+    "counts": 3,
+    "has_wrc_req": false
+   },
+   {
     "author": "Multiconcepted",
     "counts": 3,
     "has_wrc_req": false
    },
    {
-    "author": "TheMatsValk",
+    "author": "Tranquilsunrise",
     "counts": 2,
     "has_wrc_req": false
    },
@@ -68,11 +73,6 @@
    },
    {
     "author": "typin_g",
-    "counts": 2,
-    "has_wrc_req": false
-   },
-   {
-    "author": "Tranquilsunrise",
     "counts": 2,
     "has_wrc_req": false
    },
@@ -92,13 +92,13 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 9462
+  "total_counts": 9864
  },
  "100k": {
   "hoc": [
    {
     "author": "noduorg",
-    "counts": 23435
+    "counts": 23636
    },
    {
     "author": "Both_Owl_1909",
@@ -106,7 +106,7 @@
    },
    {
     "author": "TehVulpez",
-    "counts": 11472
+    "counts": 11672
    },
    {
     "author": "Lonadont",
@@ -166,7 +166,7 @@
    },
    {
     "author": "TheMatsValk",
-    "counts": 72
+    "counts": 73
    },
    {
     "author": "luca8493",
@@ -205,27 +205,27 @@
     "counts": 5
    },
    {
-    "author": "Cox_1920",
-    "counts": 5
-   },
-   {
     "author": "BobRoss938",
     "counts": 5
    },
    {
-    "author": "h0rseycat",
-    "counts": 2
+    "author": "Cox_1920",
+    "counts": 5
    },
    {
     "author": "buy_me_a_pint",
     "counts": 2
    },
    {
-    "author": "AzureCeleste",
-    "counts": 1
+    "author": "h0rseycat",
+    "counts": 2
    },
    {
     "author": "Altruistic_Action_18",
+    "counts": 1
+   },
+   {
+    "author": "AzureCeleste",
     "counts": 1
    },
    {
@@ -233,7 +233,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 82382
+  "total_counts": 82784
  },
- "latest_count": 42682377
+ "latest_count": 42682779
 }
