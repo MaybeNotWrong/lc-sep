@@ -3,12 +3,12 @@
   "hoc": [
    {
     "author": "noduorg",
-    "counts": 1442,
+    "counts": 1640,
     "has_wrc_req": true
    },
    {
     "author": "TehVulpez",
-    "counts": 1423,
+    "counts": 1622,
     "has_wrc_req": true
    },
    {
@@ -47,18 +47,13 @@
     "has_wrc_req": false
    },
    {
-    "author": "davidjl123",
-    "counts": 3,
-    "has_wrc_req": false
-   },
-   {
     "author": "Multiconcepted",
     "counts": 3,
     "has_wrc_req": false
    },
    {
-    "author": "Tranquilsunrise",
-    "counts": 2,
+    "author": "davidjl123",
+    "counts": 3,
     "has_wrc_req": false
    },
    {
@@ -73,6 +68,11 @@
    },
    {
     "author": "typin_g",
+    "counts": 2,
+    "has_wrc_req": false
+   },
+   {
+    "author": "Tranquilsunrise",
     "counts": 2,
     "has_wrc_req": false
    },
@@ -92,7 +92,7 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 3159
+  "total_counts": 3556
  },
  "100k": {
   "hoc": [
@@ -102,11 +102,11 @@
    },
    {
     "author": "noduorg",
-    "counts": 20290
+    "counts": 20488
    },
    {
     "author": "TehVulpez",
-    "counts": 8835
+    "counts": 9034
    },
    {
     "author": "Lonadont",
@@ -205,27 +205,27 @@
     "counts": 5
    },
    {
-    "author": "BobRoss938",
-    "counts": 5
-   },
-   {
     "author": "Cox_1920",
     "counts": 5
    },
    {
-    "author": "buy_me_a_pint",
-    "counts": 2
+    "author": "BobRoss938",
+    "counts": 5
    },
    {
     "author": "h0rseycat",
     "counts": 2
    },
    {
-    "author": "Altruistic_Action_18",
-    "counts": 1
+    "author": "buy_me_a_pint",
+    "counts": 2
    },
    {
     "author": "AzureCeleste",
+    "counts": 1
+   },
+   {
+    "author": "Altruistic_Action_18",
     "counts": 1
    },
    {
@@ -233,7 +233,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 76079
+  "total_counts": 76476
  },
- "latest_count": 42676074
+ "latest_count": 42676471
 }
