@@ -2,6 +2,11 @@
  "day": {
   "hoc": [
    {
+    "author": "Both_Owl_1909",
+    "counts": 778,
+    "has_wrc_req": false
+   },
+   {
     "author": "Lonadont",
     "counts": 620,
     "has_wrc_req": false
@@ -12,18 +17,13 @@
     "has_wrc_req": false
    },
    {
-    "author": "Both_Owl_1909",
-    "counts": 591,
-    "has_wrc_req": false
-   },
-   {
     "author": "typin_g",
     "counts": 386,
     "has_wrc_req": false
    },
    {
     "author": "treje",
-    "counts": 190,
+    "counts": 378,
     "has_wrc_req": false
    },
    {
@@ -77,13 +77,13 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 2437
+  "total_counts": 2812
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 5257
+    "counts": 5444
    },
    {
     "author": "noduorg",
@@ -94,12 +94,12 @@
     "counts": 1550
    },
    {
-    "author": "Trial-Name",
-    "counts": 1470
+    "author": "treje",
+    "counts": 1476
    },
    {
-    "author": "treje",
-    "counts": 1288
+    "author": "Trial-Name",
+    "counts": 1470
    },
    {
     "author": "TehVulpez",
@@ -170,7 +170,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 13625
+  "total_counts": 14000
  },
- "latest_count": 42713625
+ "latest_count": 42714000
 }
