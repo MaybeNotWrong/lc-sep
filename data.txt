@@ -7,6 +7,11 @@
     "has_wrc_req": false
    },
    {
+    "author": "treje",
+    "counts": 2,
+    "has_wrc_req": false
+   },
+   {
     "author": "artbn",
     "counts": 1,
     "has_wrc_req": false
@@ -18,11 +23,6 @@
    },
    {
     "author": "naimagawa",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
-    "author": "treje",
     "counts": 1,
     "has_wrc_req": false
    },
@@ -47,7 +47,7 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 13
+  "total_counts": 14
  },
  "100k": {
   "hoc": [
@@ -57,7 +57,7 @@
    },
    {
     "author": "treje",
-    "counts": 2505
+    "counts": 2506
    },
    {
     "author": "noduorg",
@@ -144,7 +144,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 16171
+  "total_counts": 16172
  },
- "latest_count": 42716171
+ "latest_count": 42716172
 }
