@@ -2,8 +2,18 @@
  "day": {
   "hoc": [
    {
+    "author": "Lonadont",
+    "counts": 152,
+    "has_wrc_req": false
+   },
+   {
+    "author": "noduorg",
+    "counts": 116,
+    "has_wrc_req": false
+   },
+   {
     "author": "Both_Owl_1909",
-    "counts": 81,
+    "counts": 84,
     "has_wrc_req": false
    },
    {
@@ -12,18 +22,8 @@
     "has_wrc_req": false
    },
    {
-    "author": "Lonadont",
-    "counts": 47,
-    "has_wrc_req": false
-   },
-   {
     "author": "ddodd69",
     "counts": 22,
-    "has_wrc_req": false
-   },
-   {
-    "author": "noduorg",
-    "counts": 9,
     "has_wrc_req": false
    },
    {
@@ -72,13 +72,13 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 237
+  "total_counts": 452
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 6673
+    "counts": 6676
    },
    {
     "author": "treje",
@@ -86,11 +86,11 @@
    },
    {
     "author": "noduorg",
-    "counts": 2361
+    "counts": 2468
    },
    {
     "author": "Lonadont",
-    "counts": 1653
+    "counts": 1758
    },
    {
     "author": "Trial-Name",
@@ -173,7 +173,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 16780
+  "total_counts": 16995
  },
- "latest_count": 42716780
+ "latest_count": 42716995
 }
