@@ -52,6 +52,11 @@
     "has_wrc_req": false
    },
    {
+    "author": "Multiconcepted",
+    "counts": 2,
+    "has_wrc_req": false
+   },
+   {
     "author": "noduorg",
     "counts": 2,
     "has_wrc_req": false
@@ -75,14 +80,9 @@
     "author": "typin_g",
     "counts": 1,
     "has_wrc_req": false
-   },
-   {
-    "author": "Multiconcepted",
-    "counts": 1,
-    "has_wrc_req": false
    }
   ],
-  "total_counts": 3252
+  "total_counts": 3253
  },
  "100k": {
   "hoc": [
@@ -136,7 +136,7 @@
    },
    {
     "author": "Multiconcepted",
-    "counts": 60
+    "counts": 61
    },
    {
     "author": "davidjl123",
@@ -191,7 +191,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 21316
+  "total_counts": 21317
  },
- "latest_count": 42721316
+ "latest_count": 42721317
 }
