@@ -3,7 +3,12 @@
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 15,
+    "counts": 21,
+    "has_wrc_req": false
+   },
+   {
+    "author": "Lonadont",
+    "counts": 11,
     "has_wrc_req": false
    },
    {
@@ -12,8 +17,13 @@
     "has_wrc_req": false
    },
    {
-    "author": "Lonadont",
-    "counts": 6,
+    "author": "davidjl123",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
+    "author": "artbn",
+    "counts": 1,
     "has_wrc_req": false
    },
    {
@@ -32,23 +42,18 @@
     "has_wrc_req": false
    },
    {
-    "author": "davidjl123",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
     "author": "Multiconcepted",
     "counts": 1,
     "has_wrc_req": false
    }
   ],
-  "total_counts": 36
+  "total_counts": 48
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 7203
+    "counts": 7209
    },
    {
     "author": "noduorg",
@@ -60,7 +65,7 @@
    },
    {
     "author": "Lonadont",
-    "counts": 1791
+    "counts": 1796
    },
    {
     "author": "Trial-Name",
@@ -115,11 +120,11 @@
     "counts": 8
    },
    {
-    "author": "Tranquilsunrise",
-    "counts": 6
+    "author": "artbn",
+    "counts": 7
    },
    {
-    "author": "artbn",
+    "author": "Tranquilsunrise",
     "counts": 6
    },
    {
@@ -147,7 +152,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 18100
+  "total_counts": 18112
  },
- "latest_count": 42718100
+ "latest_count": 42718112
 }
