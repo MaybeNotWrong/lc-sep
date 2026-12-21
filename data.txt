@@ -2,18 +2,18 @@
  "day": {
   "hoc": [
    {
-    "author": "Lonadont",
-    "counts": 15,
-    "has_wrc_req": false
-   },
-   {
     "author": "ddodd69",
     "counts": 15,
     "has_wrc_req": false
    },
    {
     "author": "Both_Owl_1909",
-    "counts": 14,
+    "counts": 15,
+    "has_wrc_req": false
+   },
+   {
+    "author": "Lonadont",
+    "counts": 15,
     "has_wrc_req": false
    },
    {
@@ -27,23 +27,13 @@
     "has_wrc_req": false
    },
    {
-    "author": "MrBahr12",
-    "counts": 2,
-    "has_wrc_req": false
-   },
-   {
     "author": "MrGally75",
     "counts": 2,
     "has_wrc_req": false
    },
    {
-    "author": "cuteballgames",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
-    "author": "Tranquilsunrise",
-    "counts": 1,
+    "author": "MrBahr12",
+    "counts": 2,
     "has_wrc_req": false
    },
    {
@@ -60,15 +50,25 @@
     "author": "typin_g",
     "counts": 1,
     "has_wrc_req": false
+   },
+   {
+    "author": "cuteballgames",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
+    "author": "Tranquilsunrise",
+    "counts": 1,
+    "has_wrc_req": false
    }
   ],
-  "total_counts": 62
+  "total_counts": 63
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 8810
+    "counts": 8811
    },
    {
     "author": "noduorg",
@@ -171,7 +171,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 21435
+  "total_counts": 21436
  },
- "latest_count": 42721434
+ "latest_count": 42721435
 }
