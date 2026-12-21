@@ -2,7 +2,17 @@
  "day": {
   "hoc": [
    {
+    "author": "treje",
+    "counts": 3,
+    "has_wrc_req": false
+   },
+   {
     "author": "davidjl123",
+    "counts": 3,
+    "has_wrc_req": false
+   },
+   {
+    "author": "Lonadont",
     "counts": 1,
     "has_wrc_req": false
    },
@@ -15,9 +25,14 @@
     "author": "MrGally75",
     "counts": 1,
     "has_wrc_req": false
+   },
+   {
+    "author": "ddodd69",
+    "counts": 1,
+    "has_wrc_req": false
    }
   ],
-  "total_counts": 3
+  "total_counts": 10
  },
  "100k": {
   "hoc": [
@@ -31,11 +46,11 @@
    },
    {
     "author": "treje",
-    "counts": 2554
+    "counts": 2557
    },
    {
     "author": "Lonadont",
-    "counts": 1871
+    "counts": 1872
    },
    {
     "author": "rideride",
@@ -59,7 +74,7 @@
    },
    {
     "author": "ddodd69",
-    "counts": 256
+    "counts": 257
    },
    {
     "author": "MrGally75",
@@ -75,7 +90,7 @@
    },
    {
     "author": "davidjl123",
-    "counts": 58
+    "counts": 60
    },
    {
     "author": "cuteballgames",
@@ -126,7 +141,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 21376
+  "total_counts": 21383
  },
- "latest_count": 42721375
+ "latest_count": 42721382
 }
