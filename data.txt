@@ -67,6 +67,11 @@
     "has_wrc_req": false
    },
    {
+    "author": "Antichess",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
     "author": "Tranquilsunrise",
     "counts": 1,
     "has_wrc_req": false
@@ -77,7 +82,7 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 1665
+  "total_counts": 1666
  },
  "100k": {
   "hoc": [
@@ -184,9 +189,13 @@
    {
     "author": "MaybeNotWrong",
     "counts": 1
+   },
+   {
+    "author": "Antichess",
+    "counts": 1
    }
   ],
-  "total_counts": 23038
+  "total_counts": 23039
  },
- "latest_count": 42723037
+ "latest_count": 42723038
 }
