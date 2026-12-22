@@ -3,7 +3,7 @@
   "hoc": [
    {
     "author": "Lonadont",
-    "counts": 18,
+    "counts": 19,
     "has_wrc_req": false
    },
    {
@@ -17,12 +17,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "noduorg",
+    "author": "davidjl123",
     "counts": 5,
     "has_wrc_req": false
    },
    {
-    "author": "davidjl123",
+    "author": "noduorg",
     "counts": 5,
     "has_wrc_req": false
    },
@@ -47,6 +47,11 @@
     "has_wrc_req": false
    },
    {
+    "author": "Multiconcepted",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
     "author": "rideride",
     "counts": 1,
     "has_wrc_req": false
@@ -67,17 +72,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "Multiconcepted",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
     "author": "TheMatsValk",
     "counts": 1,
     "has_wrc_req": false
    }
   ],
-  "total_counts": 74
+  "total_counts": 75
  },
  "100k": {
   "hoc": [
@@ -95,7 +95,7 @@
    },
    {
     "author": "Lonadont",
-    "counts": 2062
+    "counts": 2063
    },
    {
     "author": "rideride",
@@ -190,7 +190,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 23136
+  "total_counts": 23137
  },
- "latest_count": 42723134
+ "latest_count": 42723135
 }
