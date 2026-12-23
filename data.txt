@@ -2,6 +2,11 @@
  "day": {
   "hoc": [
    {
+    "author": "Both_Owl_1909",
+    "counts": 5,
+    "has_wrc_req": false
+   },
+   {
     "author": "davidjl123",
     "counts": 4,
     "has_wrc_req": false
@@ -12,13 +17,13 @@
     "has_wrc_req": false
    },
    {
-    "author": "Both_Owl_1909",
-    "counts": 4,
+    "author": "Multiconcepted",
+    "counts": 3,
     "has_wrc_req": false
    },
    {
-    "author": "Multiconcepted",
-    "counts": 3,
+    "author": "amazingpikachu_38",
+    "counts": 1,
     "has_wrc_req": false
    },
    {
@@ -30,20 +35,15 @@
     "author": "TehVulpez",
     "counts": 1,
     "has_wrc_req": false
-   },
-   {
-    "author": "amazingpikachu_38",
-    "counts": 1,
-    "has_wrc_req": false
    }
   ],
-  "total_counts": 18
+  "total_counts": 19
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 9618
+    "counts": 9619
    },
    {
     "author": "noduorg",
@@ -150,7 +150,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 23253
+  "total_counts": 23254
  },
- "latest_count": 42723251
+ "latest_count": 42723252
 }
