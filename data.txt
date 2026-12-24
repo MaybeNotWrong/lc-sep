@@ -1,7 +1,13 @@
 {
  "day": {
-  "hoc": [],
-  "total_counts": 0
+  "hoc": [
+   {
+    "author": "Multiconcepted",
+    "counts": 1,
+    "has_wrc_req": false
+   }
+  ],
+  "total_counts": 1
  },
  "100k": {
   "hoc": [
@@ -51,7 +57,7 @@
    },
    {
     "author": "Multiconcepted",
-    "counts": 94
+    "counts": 95
    },
    {
     "author": "Chalupa_Grandpa",
@@ -114,7 +120,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 23521
+  "total_counts": 23522
  },
- "latest_count": 42723519
+ "latest_count": 42723520
 }
