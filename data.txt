@@ -1,7 +1,13 @@
 {
  "day": {
-  "hoc": [],
-  "total_counts": 0
+  "hoc": [
+   {
+    "author": "TehVulpez",
+    "counts": 1,
+    "has_wrc_req": false
+   }
+  ],
+  "total_counts": 1
  },
  "100k": {
   "hoc": [
@@ -31,7 +37,7 @@
    },
    {
     "author": "TehVulpez",
-    "counts": 861
+    "counts": 862
    },
    {
     "author": "typin_g",
@@ -114,7 +120,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 24177
+  "total_counts": 24178
  },
- "latest_count": 42724175
+ "latest_count": 42724176
 }
