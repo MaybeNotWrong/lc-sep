@@ -2,12 +2,12 @@
  "day": {
   "hoc": [
    {
-    "author": "Multiconcepted",
+    "author": "davidjl123",
     "counts": 2,
     "has_wrc_req": false
    },
    {
-    "author": "davidjl123",
+    "author": "Multiconcepted",
     "counts": 2,
     "has_wrc_req": false
    },
@@ -15,9 +15,14 @@
     "author": "amazingpikachu_38",
     "counts": 1,
     "has_wrc_req": false
+   },
+   {
+    "author": "treje",
+    "counts": 1,
+    "has_wrc_req": false
    }
   ],
-  "total_counts": 5
+  "total_counts": 6
  },
  "100k": {
   "hoc": [
@@ -31,7 +36,7 @@
    },
    {
     "author": "treje",
-    "counts": 2831
+    "counts": 2832
    },
    {
     "author": "Lonadont",
@@ -130,7 +135,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 24317
+  "total_counts": 24318
  },
- "latest_count": 42724315
+ "latest_count": 42724316
 }
