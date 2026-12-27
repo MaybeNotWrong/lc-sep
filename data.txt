@@ -2,13 +2,18 @@
  "day": {
   "hoc": [
    {
+    "author": "davidjl123",
+    "counts": 3,
+    "has_wrc_req": false
+   },
+   {
     "author": "treje",
     "counts": 2,
     "has_wrc_req": false
    },
    {
-    "author": "davidjl123",
-    "counts": 2,
+    "author": "amazingpikachu_38",
+    "counts": 1,
     "has_wrc_req": false
    },
    {
@@ -20,14 +25,9 @@
     "author": "naimagawa",
     "counts": 1,
     "has_wrc_req": false
-   },
-   {
-    "author": "amazingpikachu_38",
-    "counts": 1,
-    "has_wrc_req": false
    }
   ],
-  "total_counts": 7
+  "total_counts": 8
  },
  "100k": {
   "hoc": [
@@ -81,7 +81,7 @@
    },
    {
     "author": "davidjl123",
-    "counts": 112
+    "counts": 113
    },
    {
     "author": "Chalupa_Grandpa",
@@ -140,7 +140,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 24439
+  "total_counts": 24440
  },
- "latest_count": 42724437
+ "latest_count": 42724438
 }
