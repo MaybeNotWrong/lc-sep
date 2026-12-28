@@ -2,6 +2,11 @@
  "day": {
   "hoc": [
    {
+    "author": "treje",
+    "counts": 3,
+    "has_wrc_req": false
+   },
+   {
     "author": "Chalupa_Grandpa",
     "counts": 2,
     "has_wrc_req": false
@@ -12,12 +17,7 @@
     "has_wrc_req": false
    },
    {
-    "author": "treje",
-    "counts": 2,
-    "has_wrc_req": false
-   },
-   {
-    "author": "TehVulpez",
+    "author": "cuteballgames",
     "counts": 1,
     "has_wrc_req": false
    },
@@ -27,12 +27,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "cuteballgames",
+    "author": "TehVulpez",
     "counts": 1,
     "has_wrc_req": false
    }
   ],
-  "total_counts": 9
+  "total_counts": 10
  },
  "100k": {
   "hoc": [
@@ -46,7 +46,7 @@
    },
    {
     "author": "treje",
-    "counts": 2853
+    "counts": 2854
    },
    {
     "author": "Lonadont",
@@ -145,7 +145,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 24599
+  "total_counts": 24600
  },
- "latest_count": 42724597
+ "latest_count": 42724598
 }
