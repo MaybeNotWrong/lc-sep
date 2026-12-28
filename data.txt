@@ -3,17 +3,22 @@
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 256,
+    "counts": 259,
     "has_wrc_req": false
    },
    {
     "author": "treje",
-    "counts": 156,
+    "counts": 201,
     "has_wrc_req": false
    },
    {
     "author": "Lonadont",
     "counts": 53,
+    "has_wrc_req": false
+   },
+   {
+    "author": "Chalupa_Grandpa",
+    "counts": 49,
     "has_wrc_req": false
    },
    {
@@ -29,11 +34,6 @@
    {
     "author": "davidjl123",
     "counts": 8,
-    "has_wrc_req": false
-   },
-   {
-    "author": "Chalupa_Grandpa",
-    "counts": 5,
     "has_wrc_req": false
    },
    {
@@ -72,13 +72,13 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 553
+  "total_counts": 645
  },
  "100k": {
   "hoc": [
    {
     "author": "Both_Owl_1909",
-    "counts": 10279
+    "counts": 10282
    },
    {
     "author": "noduorg",
@@ -86,7 +86,7 @@
    },
    {
     "author": "treje",
-    "counts": 3007
+    "counts": 3052
    },
    {
     "author": "Lonadont",
@@ -121,16 +121,16 @@
     "counts": 238
    },
    {
+    "author": "Chalupa_Grandpa",
+    "counts": 137
+   },
+   {
     "author": "davidjl123",
     "counts": 127
    },
    {
     "author": "Multiconcepted",
     "counts": 127
-   },
-   {
-    "author": "Chalupa_Grandpa",
-    "counts": 93
    },
    {
     "author": "cuteballgames",
@@ -185,7 +185,7 @@
     "counts": 1
    }
   ],
-  "total_counts": 25143
+  "total_counts": 25235
  },
- "latest_count": 42725132
+ "latest_count": 42725224
 }
