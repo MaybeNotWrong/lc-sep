@@ -33,12 +33,17 @@
    },
    {
     "author": "Multiconcepted",
-    "counts": 8,
+    "counts": 9,
     "has_wrc_req": false
    },
    {
     "author": "noduorg",
     "counts": 3,
+    "has_wrc_req": false
+   },
+   {
+    "author": "artbn",
+    "counts": 2,
     "has_wrc_req": false
    },
    {
@@ -57,11 +62,6 @@
     "has_wrc_req": false
    },
    {
-    "author": "artbn",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
     "author": "typin_g",
     "counts": 1,
     "has_wrc_req": false
@@ -72,7 +72,7 @@
     "has_wrc_req": false
    }
   ],
-  "total_counts": 536
+  "total_counts": 538
  },
  "100k": {
   "hoc": [
@@ -126,7 +126,7 @@
    },
    {
     "author": "Multiconcepted",
-    "counts": 151
+    "counts": 152
    },
    {
     "author": "davidjl123",
@@ -142,7 +142,7 @@
    },
    {
     "author": "artbn",
-    "counts": 16
+    "counts": 17
    },
    {
     "author": "TheMatsValk",
@@ -161,11 +161,11 @@
     "counts": 7
    },
    {
-    "author": "MrBahr12",
+    "author": "LeinadSpoon",
     "counts": 6
    },
    {
-    "author": "LeinadSpoon",
+    "author": "MrBahr12",
     "counts": 6
    },
    {
@@ -177,23 +177,23 @@
     "counts": 2
    },
    {
-    "author": "Typical-Lab8010",
-    "counts": 1
-   },
-   {
     "author": "MaybeNotWrong",
     "counts": 1
    },
    {
-    "author": "LeoCounting_4327",
+    "author": "Typical-Lab8010",
     "counts": 1
    },
    {
     "author": "buy_me_a_pint",
     "counts": 1
+   },
+   {
+    "author": "LeoCounting_4327",
+    "counts": 1
    }
   ],
-  "total_counts": 26160
+  "total_counts": 26162
  },
- "latest_count": 42726149
+ "latest_count": 42726151
 }
