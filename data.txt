@@ -3,6 +3,11 @@
   "hoc": [
    {
     "author": "davidjl123",
+    "counts": 3,
+    "has_wrc_req": false
+   },
+   {
+    "author": "MrGally75",
     "counts": 2,
     "has_wrc_req": false
    },
@@ -12,17 +17,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "MrGally75",
-    "counts": 2,
-    "has_wrc_req": false
-   },
-   {
     "author": "Multiconcepted",
     "counts": 2,
     "has_wrc_req": false
    },
    {
-    "author": "Lonadont",
+    "author": "cuteballgames",
     "counts": 1,
     "has_wrc_req": false
    },
@@ -32,12 +32,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "cuteballgames",
+    "author": "Lonadont",
     "counts": 1,
     "has_wrc_req": false
    }
   ],
-  "total_counts": 11
+  "total_counts": 12
  },
  "100k": {
   "hoc": [
@@ -91,7 +91,7 @@
    },
    {
     "author": "davidjl123",
-    "counts": 162
+    "counts": 163
    },
    {
     "author": "Chalupa_Grandpa",
@@ -126,11 +126,11 @@
     "counts": 7
    },
    {
-    "author": "LeinadSpoon",
+    "author": "MrBahr12",
     "counts": 6
    },
    {
-    "author": "MrBahr12",
+    "author": "LeinadSpoon",
     "counts": 6
    },
    {
@@ -142,23 +142,23 @@
     "counts": 2
    },
    {
-    "author": "MaybeNotWrong",
-    "counts": 1
-   },
-   {
     "author": "Typical-Lab8010",
     "counts": 1
    },
    {
-    "author": "buy_me_a_pint",
+    "author": "MaybeNotWrong",
     "counts": 1
    },
    {
     "author": "LeoCounting_4327",
     "counts": 1
+   },
+   {
+    "author": "buy_me_a_pint",
+    "counts": 1
    }
   ],
-  "total_counts": 26357
+  "total_counts": 26358
  },
- "latest_count": 42726346
+ "latest_count": 42726347
 }
