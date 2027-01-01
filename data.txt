@@ -2,18 +2,18 @@
  "day": {
   "hoc": [
    {
-    "author": "davidjl123",
-    "counts": 3,
-    "has_wrc_req": false
-   },
-   {
     "author": "Multiconcepted",
     "counts": 3,
     "has_wrc_req": false
    },
    {
-    "author": "MrGally75",
-    "counts": 2,
+    "author": "Lonadont",
+    "counts": 3,
+    "has_wrc_req": false
+   },
+   {
+    "author": "davidjl123",
+    "counts": 3,
     "has_wrc_req": false
    },
    {
@@ -22,7 +22,7 @@
     "has_wrc_req": false
    },
    {
-    "author": "Lonadont",
+    "author": "MrGally75",
     "counts": 2,
     "has_wrc_req": false
    },
@@ -37,7 +37,7 @@
     "has_wrc_req": false
    },
    {
-    "author": "treje",
+    "author": "TehVulpez",
     "counts": 1,
     "has_wrc_req": false
    },
@@ -47,12 +47,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "TehVulpez",
+    "author": "treje",
     "counts": 1,
     "has_wrc_req": false
    }
   ],
-  "total_counts": 17
+  "total_counts": 18
  },
  "100k": {
   "hoc": [
@@ -70,7 +70,7 @@
    },
    {
     "author": "Lonadont",
-    "counts": 2507
+    "counts": 2508
    },
    {
     "author": "rideride",
@@ -141,11 +141,11 @@
     "counts": 7
    },
    {
-    "author": "MrBahr12",
+    "author": "LeinadSpoon",
     "counts": 6
    },
    {
-    "author": "LeinadSpoon",
+    "author": "MrBahr12",
     "counts": 6
    },
    {
@@ -157,23 +157,23 @@
     "counts": 2
    },
    {
-    "author": "Typical-Lab8010",
-    "counts": 1
-   },
-   {
     "author": "MaybeNotWrong",
     "counts": 1
    },
    {
-    "author": "LeoCounting_4327",
+    "author": "Typical-Lab8010",
     "counts": 1
    },
    {
     "author": "buy_me_a_pint",
     "counts": 1
+   },
+   {
+    "author": "LeoCounting_4327",
+    "counts": 1
    }
   ],
-  "total_counts": 26363
+  "total_counts": 26364
  },
- "latest_count": 42726352
+ "latest_count": 42726353
 }
