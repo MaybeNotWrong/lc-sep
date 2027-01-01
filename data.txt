@@ -3,7 +3,7 @@
   "hoc": [
    {
     "author": "Lonadont",
-    "counts": 7,
+    "counts": 8,
     "has_wrc_req": false
    },
    {
@@ -37,7 +37,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "TehVulpez",
+    "author": "cuteballgames",
+    "counts": 1,
+    "has_wrc_req": false
+   },
+   {
+    "author": "naimagawa",
     "counts": 1,
     "has_wrc_req": false
    },
@@ -47,17 +52,12 @@
     "has_wrc_req": false
    },
    {
-    "author": "cuteballgames",
-    "counts": 1,
-    "has_wrc_req": false
-   },
-   {
-    "author": "naimagawa",
+    "author": "TehVulpez",
     "counts": 1,
     "has_wrc_req": false
    }
   ],
-  "total_counts": 27
+  "total_counts": 28
  },
  "100k": {
   "hoc": [
@@ -75,7 +75,7 @@
    },
    {
     "author": "Lonadont",
-    "counts": 2512
+    "counts": 2513
    },
    {
     "author": "rideride",
@@ -146,11 +146,11 @@
     "counts": 7
    },
    {
-    "author": "MrBahr12",
+    "author": "LeinadSpoon",
     "counts": 6
    },
    {
-    "author": "LeinadSpoon",
+    "author": "MrBahr12",
     "counts": 6
    },
    {
@@ -162,23 +162,23 @@
     "counts": 2
    },
    {
-    "author": "Typical-Lab8010",
-    "counts": 1
-   },
-   {
     "author": "MaybeNotWrong",
     "counts": 1
    },
    {
-    "author": "LeoCounting_4327",
+    "author": "Typical-Lab8010",
     "counts": 1
    },
    {
     "author": "buy_me_a_pint",
     "counts": 1
+   },
+   {
+    "author": "LeoCounting_4327",
+    "counts": 1
    }
   ],
-  "total_counts": 26373
+  "total_counts": 26374
  },
- "latest_count": 42726362
+ "latest_count": 42726363
 }
